@@ -1,0 +1,46 @@
+
+.card {
+  min-height: 500px;
+  border-radius: 15px;
+  border: 5px solid #007f5f;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  color: #fff;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.02);
+}
+
+
+.card-chicken {
+  background-color: #f28e1c;
+}
+
+.card-chicken h2 {
+  color: #fff;
+}
+
+
+.card-beef {
+  background-color: #a4161a;
+}
+
+.card-beef h2 {
+  color: #ffddcc;
+}
+
+
+.card-sushi {
+  background-color: #007f5f;
+}
+
+.card-sushi h2 {
+  color: #caffbf;
+}
+
+
+.card p {
+  font-size: 1rem;
+  line-height: 1.6;
+}
